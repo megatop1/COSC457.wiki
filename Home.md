@@ -5,4 +5,4 @@ Welcome to the COSC457 wiki!
 ## Table of Contents
 - [[Install MariaDB|Install MariaDB]]
 - [[Create Database|Create Database]]
-- [[Create Users Table|Create Users Table]]
+- [[Create Database Connector in PHP|Create Database Connector in PHP]]
