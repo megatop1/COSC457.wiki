@@ -21,4 +21,7 @@ CREATE DATABASE test;
    - VARCHAR() - meaning Variable Character, this is a string that can contain letters and numbers. The number inside is the max amount of characters allowed.
    - TIMESTAMP - this will add the current time in YYYY-MM-DD HH:MI:SS format by default.
 
+3. Give init.sql full permissions to the mysql user: `sudo chown mysql: init.sql`
+6. Open the mysql CLI: `sudo mysql -u root -p`
+7. Use the source command to create the database which currently contains the one table we have created so far.
 Source(s): https://www.taniarascia.com/create-a-simple-database-app-connecting-to-mysql-with-php/
