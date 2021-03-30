@@ -1,4 +1,4 @@
-=== Install MariaDB
+### Install MariaDB
 
 1. Install the MariaDB package: `sudo apt install mariadb-server`
 2. Run the included mysql_secure_installation security script to restrict access to the server. This is so the server can have enhanced security. This removes the test database, extra uses, and performs basic additional hardening: `sudo mysql_secure_installation`
