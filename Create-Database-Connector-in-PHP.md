@@ -3,7 +3,8 @@ We're going to use PDO (PHP Data Objects) to connect to the database. The other 
 
 1. Create a file called install.php in the root of your directory: `touch /var/www/html/cosc-457-project/install.php`
 2. We'll create a new PDO() object and place it into a variable named $connection. In this connection variable, it will declare the parameters required for a database connection: `$connection = new PDO(data source name, username, password, options);`
-3. We will now fill everything into the connection. It will require the database source, username, password and any additional parameters: ```
+3. We will now fill everything into the connection. It will require the database source, username, password and any additional parameters: 
+```
 new PDO("mysql:host=localhost", "root", "root",
   array(
       PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION
@@ -21,7 +22,7 @@ $options    = array(
                 PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION
               );
 ```
-5. Specify the connector to require config.php so it can pull data from it. 
+5. Create config.php. Then specify the connector to require config.php so it can pull data from it. 
 ```
 require "config.php";
 
@@ -54,4 +55,6 @@ try {
   echo $sql . "<br>" . $error->getMessage();
 }
 ```
-8. To run the install, just navigate to your install.php file on the front end. 
+8. To run the install, just navigate to your install.php file on the front end. 127.0.0.1/cosc457-project/install.php. If you get prompted with **could not find driver** then install the following package: `sudo apt install php-mysql`
+9. Restart apache: `systemctl restart apache2`
+10. 
