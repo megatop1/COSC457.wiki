@@ -57,4 +57,12 @@ try {
 ```
 8. To run the install, just navigate to your install.php file on the front end. 127.0.0.1/cosc457-project/install.php. If you get prompted with **could not find driver** then install the following package: `sudo apt install php-mysql`
 9. Restart apache: `systemctl restart apache2`
-10. 
+
+### Create Database Connection User
+1. This user will connect the database to our apache web server. This is more secure than using root. Lets begin by opening the mysql CLI: `sudo mysql -u root -p`
+2. Create the user: `CREATE USER 'connection'@'localhost' IDENTIFIED BY 'towson';`
+3. Grant all permission to the user at localhost: `GRANT ALL PRIVILEGES ON *.* TO 'connection'@'localhost';`
+4. Flush the privileges table for changes to take effect: `FLUSH PRIVILEGES;`
+5. Open config.php and change the username to use the user we created named `connection`
+6. Save the file and refresh the webpage. If you get the following error **General error: 1007 Can't create database 'test'; database exists** then delete the current test database. `DROP DATABASE TEST;`
+7. Refresh the webpage and you should be prompted with **Database and table users created successfully.**
