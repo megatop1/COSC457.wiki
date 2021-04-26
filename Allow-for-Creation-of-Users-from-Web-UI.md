@@ -1,4 +1,4 @@
-=== Overview 
+### Overview 
 Description: We want to allow for the creation of users from our web frontend. When a user enters all the correct fields in the web frontend, then a new user will be added to the database. We can then query later on to see our registered users on our site.
 
 1. Forms in web programming contain GET and POST requests, and PHP is no different. A A $_POST array is available in PHP to handle POST requests. We can create a form with an input type of text and give the form a name. Start by opening **create.php**. 
@@ -65,3 +65,4 @@ $statement = $connection->prepare($sql);
 $statement->execute($new_user);
 ```
 8. Restart apache: `systemctl restart apache2`
+9. Lets test it. Open the webpage, click **Create** -> fill out all the fields --> click **Submit**
