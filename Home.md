@@ -11,3 +11,4 @@ Welcome to the COSC457 wiki!
 - [[Building the Read Page]]
 - [[Setup SSH]]
 - [[Create an editable list of all users]]
+- [[Using HTTP query strings]]
