@@ -12,3 +12,4 @@ Welcome to the COSC457 wiki!
 - [[Setup SSH]]
 - [[Create an editable list of all users]]
 - [[Using HTTP query strings]]
+- [[Modifying an existing user]]
