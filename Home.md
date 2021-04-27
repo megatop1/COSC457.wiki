@@ -13,3 +13,4 @@ Welcome to the COSC457 wiki!
 - [[Create an editable list of all users]]
 - [[Using HTTP query strings]]
 - [[Modifying an existing user]]
+- [[Deleting entries from a database]]
