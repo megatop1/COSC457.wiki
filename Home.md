@@ -7,3 +7,4 @@ Welcome to the COSC457 wiki!
 - [[Create Database|Create Database]]
 - [[Create Database Connector in PHP|Create Database Connector in PHP]]
 - [[Allow for Creation of Users from Web UI]]
+- [[Escaping HTML]]
