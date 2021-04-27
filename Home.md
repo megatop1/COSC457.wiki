@@ -9,3 +9,4 @@ Welcome to the COSC457 wiki!
 - [[Allow for Creation of Users from Web UI]]
 - [[Escaping HTML]]
 - [[Building the Read Page]]
+- [[Setup SSH]]
